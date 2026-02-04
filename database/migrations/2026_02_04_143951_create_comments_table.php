@@ -12,7 +12,10 @@ return new class extends Migration {
             $table->id();
             $table->string('author_name');
             $table->string('content');
-            $table->foreignIdFor(Article::class);
+            $table->foreignIdFor(Article::class)
+                ->constrained()
+                ->cascadeOnDelete();
+            $table->timestamp('created_at')->useCurrent();
         });
     }
 

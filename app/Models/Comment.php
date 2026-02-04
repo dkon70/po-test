@@ -7,12 +7,16 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Comment extends Model
 {
-    public $timestamps = false;
+    const UPDATED_AT = null;
 
     protected $fillable = [
         'author_name',
         'content',
         'article_id',
+    ];
+
+    protected $casts = [
+        'created_at' => 'datetime',
     ];
 
     public function article(): BelongsTo
