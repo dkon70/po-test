@@ -8,7 +8,7 @@ export default function AppLayout({ children }: PropsWithChildren) {
                 <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
                     <Link to="/">
                         <h1 className="text-xl font-semibold hover:cursor-pointer">
-                            My Blog
+                            Блог
                         </h1>
                     </Link>
                 </div>
